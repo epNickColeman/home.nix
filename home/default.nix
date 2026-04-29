@@ -198,7 +198,7 @@ in
       query
       polars
       # highlight
-      semver
+      # semver # TODO: waiting for 0.112 support (https://github.com/abusch/nu_plugin_semver)
     ];
   };
 
