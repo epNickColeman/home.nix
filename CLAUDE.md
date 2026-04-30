@@ -31,7 +31,7 @@ There are no tests or linters. Validation happens at build time via `darwin-rebu
 - Shared libraries in `lib/shared/` are auto-discovered and merged into `lib` (e.g., `lib.plists.merge`)
 
 **Directory layout:**
-- `home/modules/tools/` — modular tool configs (git, aws, dotnet, dasel, skim, haskell)
+- `home/modules/tools/` — modular tool configs (git, aws, dotnet, dasel, skim)
 - `home/modules/secureEnv/` — 1Password → Keychain → environment variable secrets
 - `home/work/` — work-specific config and secrets
 - `darwin/` — macOS system preferences, dock, spotlight
