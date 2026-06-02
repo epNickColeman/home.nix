@@ -194,7 +194,7 @@ in
   programs.nushell = {
     enable = true;
     plugins = with pkgs.nushellPlugins; [
-      hcl
+      # hcl # TODO: waiting for 0.113 support
       query
       polars
       # highlight

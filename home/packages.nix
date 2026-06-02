@@ -57,5 +57,6 @@
 
     yt-dlp
     gh # GitHub CLI
+    terraform
   ];
 }

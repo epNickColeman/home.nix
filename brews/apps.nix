@@ -34,8 +34,7 @@
         "donjayamanne.githistory"
         "eamodio.gitlens"
         "giltho.comby-vscode"
-        "GitHub.copilot"
-        "GitHub.copilot-chat"
+        # GitHub.copilot + copilot-chat now built-in to VSCode
         "GraphQL.vscode-graphql-syntax"
         "GraphQL.vscode-graphql"
         "hashicorp.terraform"
