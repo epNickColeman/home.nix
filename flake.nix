@@ -73,6 +73,7 @@
         {
           home-manager.useGlobalPkgs = true;
           home-manager.useUserPackages = true;
+          home-manager.backupFileExtension = "backup";
           home-manager.users.${user.name} = ./home;
           home-manager.extraSpecialArgs = { inherit inputs user; };
         }
