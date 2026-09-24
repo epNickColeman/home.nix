@@ -6,4 +6,8 @@ self: super: {
   direnv = super.direnv.overrideAttrs (oldAttrs: {
     doCheck = false;
   });
+  # BUSL-licensed, so never cached; its Go test suite dominates every rebuild
+  vault = super.vault.overrideAttrs (oldAttrs: {
+    doCheck = false;
+  });
 }
