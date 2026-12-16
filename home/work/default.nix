@@ -18,6 +18,7 @@ in
   home.packages = [
     pkgs.claude-code
     pkgs.gh-copilot-cli
+    pkgs.kafkactl # utility-scripts' ep-kctl
   ];
 
   tools.dotnet = {
@@ -60,7 +61,7 @@ in
       EP_NPM_TOKEN = {
         account = "educationperfect.1password.com";
         vault = "Dev - Shared";
-        item = "NPM readonly token";
+        item = "lrhzs4h4a7jiy4dvi3xi2eim3m"; # "NPM readonly token (local development)"; ID as op:// refs reject "("
         field = "token";
         required = true; # Needed for package installation
       };
